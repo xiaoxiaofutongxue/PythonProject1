@@ -8,3 +8,4 @@ class Function:
 a = Function()
 a.getString()
 a.printString()
+print("123")
